@@ -1,0 +1,3 @@
+SUBSYSTEM=="sound", ACTION=="add|change", KERNEL=="card*", \
+    SUBSYSTEMS=="pci", ATTRS{subsystem_vendor}=="0x1028", ATTRS{subsystem_device}=="0x08b8", \
+        ENV{PULSE_PROFILE_SET}="dell-latitude-5400.conf"
